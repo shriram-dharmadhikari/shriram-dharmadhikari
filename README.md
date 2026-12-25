@@ -1,17 +1,20 @@
+
 # Hi, I'm Shriram Dharmadhikari 👋
 
-### Aspiring AI Engineer | Generative AI | Agentic AI | Software Engineering
+### AI Engineer | Agentic AI Engineer | Forward Deployed Engineer
 
-I'm focused on building intelligent applications and exploring the intersection of AI engineering, software development, and autonomous systems.
+I build AI-powered applications, explore agentic systems, and work on practical engineering problems using Generative AI, Large Language Models, and Retrieval-Augmented Generation.
 
-I enjoy working on practical engineering problems involving Large Language Models, Retrieval-Augmented Generation (RAG), AI agents, and scalable application development.
+My focus is on turning ideas into working applications through experimentation, thoughtful engineering, and continuous improvement.
+
+🌐 **Portfolio:** https://shriram-ai-portfolio.vercel.app/
 
 ### 🚀 Current Focus
 
-- Building AI-powered autonomous agents.
-- Developing Retrieval-Augmented Generation (RAG) systems.
+- Building AI-powered agents and intelligent workflows.
+- Developing Retrieval-Augmented Generation (RAG) applications.
 - Exploring LLM orchestration, embeddings, and semantic search.
-- Strengthening software engineering and system design fundamentals.
+- Strengthening backend engineering, system design, and cloud fundamentals.
 - Building and deploying practical AI applications.
 
 ### 🛠️ Technical Skills
@@ -28,26 +31,38 @@ I enjoy working on practical engineering problems involving Large Language Model
 
 ### 📌 Featured Projects
 
-| Project | Description |
-|---|---|
-| Customer Support AI Agent | Intelligent customer support and query resolution |
-| Enterprise RAG AI Agent | Document intelligence and knowledge retrieval |
+**1. Customer Support AI Agent**
 
-*Project implementations and technical documentation are being developed.*
+AI-powered assistant that answers customer queries using a focused knowledge base.
+
+- [GitHub Repository](https://github.com/shriram-dharmadhikari/customer-support-ai-agent)
+- [Live Demo](https://huggingface.co/spaces/shriram-ai/customer-support-agent)
+
+**2. Enterprise RAG Agent**
+
+Document-based question-answering application using semantic retrieval and language models.
+
+- [GitHub Repository](https://github.com/shriram-dharmadhikari/enterprise-rag-agent)
+- [Live Demo](https://huggingface.co/spaces/shriram-ai/Enterprise-Rag-Agent)
 
 ### 🤗 AI Development
 
-Hugging Face: https://huggingface.co/
+Explore my AI applications and experiments:
+
+[Hugging Face Profile](https://huggingface.co/shriram-ai)
 
 ### 🎯 Engineering Philosophy
 
-Build. Experiment. Measure. Improve.
+**Build. Experiment. Measure. Improve.**
 
 I believe in understanding the engineering behind a solution, writing maintainable code, testing assumptions, and building systems that solve real-world problems.
 
-### 🤝 Connect With Me
+### 🌐 Find Me Across Platforms
 
-- GitHub: https://github.com/shriram-dharmadhikari
+- [Portfolio](https://shriram-ai-portfolio.vercel.app/)
+- [GitHub](https://github.com/shriram-dharmadhikari)
+- [Hugging Face](https://huggingface.co/shriram-ai)
+- [Devpost](https://devpost.com/dshriram1204)
 
 ---
 
